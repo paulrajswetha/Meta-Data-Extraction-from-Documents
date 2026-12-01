@@ -3,12 +3,15 @@ import json
 import time
 import hashlib
 from typing import Optional
+from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 from google import genai
 from google.genai import types
 from google.genai.errors import APIError
 
-MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+load_dotenv(override=True)
+
+MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 THROTTLE_SECONDS = float(os.getenv("GEMINI_THROTTLE_SECONDS", "6"))
 MAX_RETRIES = 5
 CACHE_DIR = "cache"
