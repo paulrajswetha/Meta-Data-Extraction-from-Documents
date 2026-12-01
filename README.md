@@ -72,16 +72,12 @@ extracted. Dates are compared after normalising the format, and party names afte
 trimming whitespace and ignoring case. Nothing else is normalised, so a missing dot
 or a trailing full stop counts as a miss.
 
-### 2.1 Test set predictions
+### 2.1 Test set predictions [Sample Screenshot of Output Testing]
 
-Saved in `predictions/test_predictions.csv` (one row per file in `data/test/`):
+Saved in `predictions/test_predictions.csv` (one row per file in `data/test/`).
+Console output of `python main.py`:
 
-| File | Value | Start | End | Notice | Party One | Party Two |
-| --- | ---: | --- | --- | ---: | --- | --- |
-| `156155545-Rental-Agreement-Kns-Home` | 12000 | 15.12.2012 | 14.11.2013 | 30 | V.K.NATARAJ | VYSHNAVI DAIRY SPECIALITIES Private Ltd. |
-| `228094620-Rental-Agreement` | 15000 | 07.07.2013 | 06.06.2014 | 30 | KAPIL MEHROTRA | B.Kishore |
-| `24158401-Rental-Agreement` | 12000 | 01.04.2008 | 31.03.2009 | 60 | Hanumaiah | Vishal Bhardwaj |
-| `95980236-Rental-Agreement` | 9000 | 01.04.2010 | 28.02.2011 | 30 | S.Sakunthala | V.V Ravi Kian |
+![Test set predictions from main.py](sample/Sample.png)
 
 Per-field recall against `data/test.csv` (produced by `python -m src.evaluate_test`,
 saved to `predictions/test_evaluation_report.csv`):
