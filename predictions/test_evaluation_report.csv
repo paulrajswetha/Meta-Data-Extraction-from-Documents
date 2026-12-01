@@ -1,0 +1,7 @@
+Field,True_Matches,False_Matches,Recall (%)
+Agreement Value,4,0,100.0
+Agreement Start Date,4,0,100.0
+Agreement End Date,3,1,75.0
+Renewal Notice (Days),4,0,100.0
+Party One,4,0,100.0
+Party Two,4,0,100.0
