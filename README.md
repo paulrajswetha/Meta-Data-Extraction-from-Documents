@@ -207,7 +207,7 @@ Never commit `.env`. Optional environment variables:
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model name |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Gemini model name |
 | `GEMINI_THROTTLE_SECONDS` | `6` | Pause after every call, to stay inside rate limits |
 
 Calls that fail with HTTP 429, 500 or 503 are retried up to five times with growing
